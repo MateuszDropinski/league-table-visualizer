@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-12-01",
   "league": {
     "country": "Spain",
     "id": 2,
@@ -181,6 +181,22 @@
     {
       "drawn": 4,
       "form": [],
+      "goalDifference": 0,
+      "goalsAgainst": 14,
+      "goalsFor": 14,
+      "id": 466734304,
+      "logo": "https://e0.365dm.com/football/badges/64/544.png",
+      "lost": 6,
+      "name": "Espanyol",
+      "played": 14,
+      "points": 16,
+      "rank": 11,
+      "shortName": "Espanyol",
+      "won": 4
+    },
+    {
+      "drawn": 4,
+      "form": [],
       "goalDifference": -10,
       "goalsAgainst": 24,
       "goalsFor": 14,
@@ -190,24 +206,8 @@
       "name": "Osasuna",
       "played": 14,
       "points": 16,
-      "rank": 11,
-      "shortName": "Osasuna",
-      "won": 4
-    },
-    {
-      "drawn": 3,
-      "form": [],
-      "goalDifference": 0,
-      "goalsAgainst": 14,
-      "goalsFor": 14,
-      "id": 466734304,
-      "logo": "https://e0.365dm.com/football/badges/64/544.png",
-      "lost": 6,
-      "name": "Espanyol",
-      "played": 13,
-      "points": 15,
       "rank": 12,
-      "shortName": "Espanyol",
+      "shortName": "Osasuna",
       "won": 4
     },
     {
@@ -275,6 +275,22 @@
       "won": 3
     },
     {
+      "drawn": 4,
+      "form": [],
+      "goalDifference": -13,
+      "goalsAgainst": 21,
+      "goalsFor": 8,
+      "id": 2646355676,
+      "logo": "https://e0.365dm.com/football/badges/64/1199.png",
+      "lost": 7,
+      "name": "Getafe",
+      "played": 14,
+      "points": 13,
+      "rank": 17,
+      "shortName": "Getafe",
+      "won": 3
+    },
+    {
       "drawn": 6,
       "form": [],
       "goalDifference": -7,
@@ -286,25 +302,9 @@
       "name": "Levante",
       "played": 14,
       "points": 12,
-      "rank": 17,
+      "rank": 18,
       "shortName": "Levante",
       "won": 2
-    },
-    {
-      "drawn": 3,
-      "form": [],
-      "goalDifference": -13,
-      "goalsAgainst": 21,
-      "goalsFor": 8,
-      "id": 2646355676,
-      "logo": "https://e0.365dm.com/football/badges/64/1199.png",
-      "lost": 7,
-      "name": "Getafe",
-      "played": 13,
-      "points": 12,
-      "rank": 18,
-      "shortName": "Getafe",
-      "won": 3
     },
     {
       "drawn": 5,
