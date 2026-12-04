@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-05",
   "league": {
     "country": "Spain",
     "id": 2,
@@ -115,6 +115,22 @@
       "won": 7
     },
     {
+      "drawn": 5,
+      "form": [],
+      "goalDifference": 1,
+      "goalsAgainst": 21,
+      "goalsFor": 22,
+      "id": 3886177146,
+      "logo": "https://e0.365dm.com/football/badges/64/1181.png",
+      "lost": 5,
+      "name": "Alaves",
+      "played": 15,
+      "points": 20,
+      "rank": 7,
+      "shortName": "Alaves",
+      "won": 5
+    },
+    {
       "drawn": 2,
       "form": [],
       "goalDifference": -10,
@@ -126,7 +142,7 @@
       "name": "Racing Santander",
       "played": 14,
       "points": 20,
-      "rank": 7,
+      "rank": 8,
       "shortName": "R Santandr",
       "won": 6
     },
@@ -142,24 +158,8 @@
       "name": "Athletic Club",
       "played": 13,
       "points": 19,
-      "rank": 8,
-      "shortName": "Ath Club",
-      "won": 5
-    },
-    {
-      "drawn": 4,
-      "form": [],
-      "goalDifference": 1,
-      "goalsAgainst": 19,
-      "goalsFor": 20,
-      "id": 3886177146,
-      "logo": "https://e0.365dm.com/football/badges/64/1181.png",
-      "lost": 5,
-      "name": "Alaves",
-      "played": 14,
-      "points": 19,
       "rank": 9,
-      "shortName": "Alaves",
+      "shortName": "Ath Club",
       "won": 5
     },
     {
@@ -179,17 +179,17 @@
       "won": 5
     },
     {
-      "drawn": 4,
+      "drawn": 5,
       "form": [],
       "goalDifference": 0,
-      "goalsAgainst": 14,
-      "goalsFor": 14,
+      "goalsAgainst": 16,
+      "goalsFor": 16,
       "id": 466734304,
       "logo": "https://e0.365dm.com/football/badges/64/544.png",
       "lost": 6,
       "name": "Espanyol",
-      "played": 14,
-      "points": 16,
+      "played": 15,
+      "points": 17,
       "rank": 11,
       "shortName": "Espanyol",
       "won": 4

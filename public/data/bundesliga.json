@@ -6,7 +6,7 @@
     "country": "Germany",
     "season": 2026
   },
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-12-05",
   "sources": [
     {
       "name": "Bundesliga",
@@ -19,11 +19,27 @@
   ],
   "teams": [
     {
+      "id": 2892397448,
+      "name": "Bayern Munich",
+      "shortName": "Bayern",
+      "logo": "https://e0.365dm.com/football/badges/64/530.png",
+      "rank": 1,
+      "points": 26,
+      "played": 12,
+      "won": 7,
+      "drawn": 5,
+      "lost": 0,
+      "goalsFor": 31,
+      "goalsAgainst": 10,
+      "goalDifference": 21,
+      "form": []
+    },
+    {
       "id": 3869637164,
       "name": "Borussia Dortmund",
       "shortName": "Dortmund",
       "logo": "https://e0.365dm.com/football/badges/64/241.png",
-      "rank": 1,
+      "rank": 2,
       "points": 24,
       "played": 11,
       "won": 7,
@@ -32,22 +48,6 @@
       "goalsFor": 18,
       "goalsAgainst": 9,
       "goalDifference": 9,
-      "form": []
-    },
-    {
-      "id": 2892397448,
-      "name": "Bayern Munich",
-      "shortName": "Bayern",
-      "logo": "https://e0.365dm.com/football/badges/64/530.png",
-      "rank": 2,
-      "points": 23,
-      "played": 11,
-      "won": 6,
-      "drawn": 5,
-      "lost": 0,
-      "goalsFor": 30,
-      "goalsAgainst": 10,
-      "goalDifference": 20,
       "form": []
     },
     {
@@ -185,13 +185,13 @@
       "logo": "https://e0.365dm.com/football/badges/64/1399.png",
       "rank": 11,
       "points": 13,
-      "played": 11,
+      "played": 12,
       "won": 3,
       "drawn": 4,
-      "lost": 4,
+      "lost": 5,
       "goalsFor": 16,
-      "goalsAgainst": 16,
-      "goalDifference": 0,
+      "goalsAgainst": 17,
+      "goalDifference": -1,
       "form": []
     },
     {

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-05",
   "league": {
     "country": "Italy",
     "id": 4,
@@ -37,14 +37,14 @@
     {
       "drawn": 3,
       "form": [],
-      "goalDifference": 29,
-      "goalsAgainst": 11,
+      "goalDifference": 28,
+      "goalsAgainst": 12,
       "goalsFor": 40,
       "id": 3721349120,
       "logo": "https://e0.365dm.com/football/badges/64/844.png",
-      "lost": 0,
+      "lost": 1,
       "name": "Roma",
-      "played": 13,
+      "played": 14,
       "points": 33,
       "rank": 2,
       "shortName": "Roma",
@@ -115,6 +115,22 @@
       "won": 7
     },
     {
+      "drawn": 4,
+      "form": [],
+      "goalDifference": 3,
+      "goalsAgainst": 15,
+      "goalsFor": 18,
+      "id": 4194880492,
+      "logo": "https://e0.365dm.com/football/badges/64/1104.png",
+      "lost": 4,
+      "name": "Bologna",
+      "played": 14,
+      "points": 22,
+      "rank": 7,
+      "shortName": "Bologna",
+      "won": 6
+    },
+    {
       "drawn": 3,
       "form": [],
       "goalDifference": 4,
@@ -126,7 +142,7 @@
       "name": "Juventus",
       "played": 13,
       "points": 21,
-      "rank": 7,
+      "rank": 8,
       "shortName": "Juventus",
       "won": 6
     },
@@ -142,24 +158,8 @@
       "name": "Napoli",
       "played": 13,
       "points": 19,
-      "rank": 8,
-      "shortName": "Napoli",
-      "won": 5
-    },
-    {
-      "drawn": 4,
-      "form": [],
-      "goalDifference": 2,
-      "goalsAgainst": 15,
-      "goalsFor": 17,
-      "id": 4194880492,
-      "logo": "https://e0.365dm.com/football/badges/64/1104.png",
-      "lost": 4,
-      "name": "Bologna",
-      "played": 13,
-      "points": 19,
       "rank": 9,
-      "shortName": "Bologna",
+      "shortName": "Napoli",
       "won": 5
     },
     {

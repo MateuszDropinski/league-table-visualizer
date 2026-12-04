@@ -6,7 +6,7 @@
     "country": "France",
     "season": 2026
   },
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-12-05",
   "sources": [
     {
       "name": "Sky Sports",
@@ -24,14 +24,14 @@
       "shortName": "PSG",
       "logo": "https://e0.365dm.com/football/badges/64/823.png",
       "rank": 1,
-      "points": 29,
-      "played": 12,
-      "won": 9,
+      "points": 32,
+      "played": 13,
+      "won": 10,
       "drawn": 2,
       "lost": 1,
-      "goalsFor": 27,
+      "goalsFor": 29,
       "goalsAgainst": 12,
-      "goalDifference": 15,
+      "goalDifference": 17,
       "form": []
     },
     {
@@ -169,13 +169,13 @@
       "logo": "https://e0.365dm.com/football/badges/64/526.png",
       "rank": 10,
       "points": 17,
-      "played": 12,
+      "played": 13,
       "won": 4,
       "drawn": 5,
-      "lost": 3,
+      "lost": 4,
       "goalsFor": 19,
-      "goalsAgainst": 17,
-      "goalDifference": 2,
+      "goalsAgainst": 19,
+      "goalDifference": 0,
       "form": []
     },
     {
