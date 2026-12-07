@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "league": {
     "country": "Spain",
     "id": 2,
@@ -85,18 +85,18 @@
     {
       "drawn": 4,
       "form": [],
-      "goalDifference": 0,
-      "goalsAgainst": 22,
-      "goalsFor": 22,
+      "goalDifference": 5,
+      "goalsAgainst": 23,
+      "goalsFor": 28,
       "id": 2550096223,
       "logo": "https://e0.365dm.com/football/badges/64/675.png",
       "lost": 4,
       "name": "Sevilla",
-      "played": 14,
-      "points": 22,
+      "played": 15,
+      "points": 25,
       "rank": 5,
       "shortName": "Sevilla",
-      "won": 6
+      "won": 7
     },
     {
       "drawn": 1,
@@ -325,14 +325,14 @@
     {
       "drawn": 5,
       "form": [],
-      "goalDifference": -16,
-      "goalsAgainst": 28,
-      "goalsFor": 12,
+      "goalDifference": -21,
+      "goalsAgainst": 34,
+      "goalsFor": 13,
       "id": 1115431250,
       "logo": "https://e0.365dm.com/football/badges/64/1193.png",
-      "lost": 9,
+      "lost": 10,
       "name": "Malaga",
-      "played": 14,
+      "played": 15,
       "points": 5,
       "rank": 20,
       "shortName": "Malaga",

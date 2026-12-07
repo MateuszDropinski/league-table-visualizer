@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "league": {
     "country": "Poland",
     "id": 6,
@@ -223,6 +223,22 @@
       "won": 6
     },
     {
+      "drawn": 3,
+      "form": [],
+      "goalDifference": -8,
+      "goalsAgainst": 25,
+      "goalsFor": 17,
+      "id": 187560739,
+      "logo": "https://media.cms.ekstraklasa.org/teams/WPŁ/efed6802-8252-44a1-9d1b-943d224c4b50/crest.jpg",
+      "lost": 8,
+      "name": "Wisła Płock",
+      "played": 16,
+      "points": 18,
+      "rank": 14,
+      "shortName": "Wisła Płock",
+      "won": 5
+    },
+    {
       "drawn": 8,
       "form": [],
       "goalDifference": -1,
@@ -234,25 +250,9 @@
       "name": "Widzew Łódź",
       "played": 17,
       "points": 17,
-      "rank": 14,
+      "rank": 15,
       "shortName": "Widzew Łódź",
       "won": 3
-    },
-    {
-      "drawn": 3,
-      "form": [],
-      "goalDifference": -9,
-      "goalsAgainst": 25,
-      "goalsFor": 16,
-      "id": 187560739,
-      "logo": "https://media.cms.ekstraklasa.org/teams/WPŁ/efed6802-8252-44a1-9d1b-943d224c4b50/crest.jpg",
-      "lost": 8,
-      "name": "Wisła Płock",
-      "played": 15,
-      "points": 15,
-      "rank": 15,
-      "shortName": "Wisła Płock",
-      "won": 4
     },
     {
       "drawn": 3,
@@ -273,14 +273,14 @@
     {
       "drawn": 4,
       "form": [],
-      "goalDifference": -10,
-      "goalsAgainst": 29,
+      "goalDifference": -11,
+      "goalsAgainst": 30,
       "goalsFor": 19,
       "id": 3603567904,
       "logo": "https://media.cms.ekstraklasa.org/teams/ŚLĄ/efed6802-8252-44a1-9d1b-943d224c4b50/crest.jpg",
-      "lost": 9,
+      "lost": 10,
       "name": "Śląsk Wrocław",
-      "played": 16,
+      "played": 17,
       "points": 13,
       "rank": 17,
       "shortName": "Śląsk Wrocław",
