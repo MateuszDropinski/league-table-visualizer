@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-10",
   "league": {
     "country": "Spain",
     "id": 2,
@@ -99,6 +99,22 @@
       "won": 7
     },
     {
+      "drawn": 5,
+      "form": [],
+      "goalDifference": 9,
+      "goalsAgainst": 16,
+      "goalsFor": 25,
+      "id": 3514151793,
+      "logo": "https://e0.365dm.com/football/badges/64/1195.png",
+      "lost": 4,
+      "name": "Athletic Club",
+      "played": 15,
+      "points": 23,
+      "rank": 6,
+      "shortName": "Ath Club",
+      "won": 6
+    },
+    {
       "drawn": 1,
       "form": [],
       "goalDifference": -8,
@@ -110,7 +126,7 @@
       "name": "Real Sociedad",
       "played": 16,
       "points": 22,
-      "rank": 6,
+      "rank": 7,
       "shortName": "Sociedad",
       "won": 7
     },
@@ -126,25 +142,9 @@
       "name": "Villarreal",
       "played": 15,
       "points": 21,
-      "rank": 7,
+      "rank": 8,
       "shortName": "Villarreal",
       "won": 6
-    },
-    {
-      "drawn": 5,
-      "form": [],
-      "goalDifference": 4,
-      "goalsAgainst": 16,
-      "goalsFor": 20,
-      "id": 3514151793,
-      "logo": "https://e0.365dm.com/football/badges/64/1195.png",
-      "lost": 4,
-      "name": "Athletic Club",
-      "played": 14,
-      "points": 20,
-      "rank": 8,
-      "shortName": "Ath Club",
-      "won": 5
     },
     {
       "drawn": 5,
@@ -213,14 +213,14 @@
     {
       "drawn": 3,
       "form": [],
-      "goalDifference": -5,
-      "goalsAgainst": 23,
+      "goalDifference": -10,
+      "goalsAgainst": 28,
       "goalsFor": 18,
       "id": 3181585769,
       "logo": "https://e0.365dm.com/football/badges/64/1168.png",
-      "lost": 6,
+      "lost": 7,
       "name": "Rayo Vallecano",
-      "played": 14,
+      "played": 15,
       "points": 18,
       "rank": 13,
       "shortName": "R Vallecano",
