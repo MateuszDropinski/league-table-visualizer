@@ -104,6 +104,25 @@ test('rows never go below the floor, and the table scrolls instead', () => {
   assert.ok(computeGrid(teams, exact + 76).rowHeight > MIN_ROW_HEIGHT)
 })
 
+test('a small fit tolerance absorbs only a few pixels of total overflow', () => {
+  const teams = table(41, 1)
+  const fitTolerance = 8
+
+  const fits = computeGrid(teams, 894, MIN_ROW_HEIGHT, fitTolerance)
+  assert.equal(fits.height, 894)
+  assert.equal(fits.rowHeight, 894 / 41)
+  assert.equal(fits.scrolls, false)
+
+  const scrolls = computeGrid(teams, 893, MIN_ROW_HEIGHT, fitTolerance)
+  assert.equal(scrolls.height, 902)
+  assert.equal(scrolls.rowHeight, MIN_ROW_HEIGHT)
+  assert.equal(scrolls.scrolls, true)
+
+  // A small number of rows must still leave room for their contents.
+  assert.equal(computeGrid(table(2, 1), 42, MIN_ROW_HEIGHT, fitTolerance).rowHeight, 21)
+  assert.equal(computeGrid(table(2, 1), 41, MIN_ROW_HEIGHT, fitTolerance).scrolls, true)
+})
+
 test('a league where every team is level is a single row', () => {
   const grid = computeGrid(table(...new Array(20).fill(1)), 800)
 

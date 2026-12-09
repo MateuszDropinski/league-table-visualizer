@@ -1,6 +1,6 @@
 import { useLayoutEffect, useMemo, useRef, useState } from 'react'
 
-import { computeGrid, type GridRow } from '../lib/layout-engine'
+import { computeGrid, MIN_ROW_HEIGHT, type GridRow } from '../lib/layout-engine'
 import type { LeagueAccent } from '../lib/league-accent'
 import { matchesBehind, mostPlayed } from '../lib/matches-behind'
 import { CHIP_MODES, chipInnerGap, chipLayout, lineWidth, rowLineBudget, rowMetrics, tableWidth, TOUCH_TABLE_WIDTH, type ChipWidths, type RowMetrics } from '../lib/row-metrics'
@@ -39,6 +39,8 @@ const AXIS_GRADIENT =
   'rgb(244 63 94 / 0.05) 62%, ' +
   'rgb(244 63 94 / 0.28) 100%)'
 
+const DESKTOP_FIT_TOLERANCE = 8
+
 interface LeagueTableProps {
   standings: StandingsFile
   accent: LeagueAccent
@@ -50,8 +52,12 @@ export function LeagueTable({ standings, accent }: LeagueTableProps) {
   const [ref, size] = useElementSize<HTMLDivElement>()
   const viewportHeight = useViewportHeight()
 
-  const grid = useMemo(() => computeGrid(standings.teams, viewportHeight), [standings.teams, viewportHeight])
   const compact = size.width < TOUCH_TABLE_WIDTH
+  const fitTolerance = compact ? 0 : DESKTOP_FIT_TOLERANCE
+  const grid = useMemo(
+    () => computeGrid(standings.teams, viewportHeight, MIN_ROW_HEIGHT, fitTolerance),
+    [standings.teams, viewportHeight, fitTolerance],
+  )
   const metrics = useMemo(() => rowMetrics(grid.rowHeight, compact), [grid.rowHeight, compact])
   const played = useMemo(() => mostPlayed(standings.teams), [standings.teams])
   const measurementRef = useRef<HTMLDivElement>(null)
