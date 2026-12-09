@@ -5,7 +5,6 @@ import type { LeagueAccent } from '../lib/league-accent'
 import { matchesBehind, mostPlayed } from '../lib/matches-behind'
 import { CHIP_MODES, chipInnerGap, chipLayout, lineWidth, rowLineBudget, rowMetrics, tableWidth, TOUCH_TABLE_WIDTH, type ChipWidths, type RowMetrics } from '../lib/row-metrics'
 import { useElementSize } from '../lib/use-element-size'
-import { useViewportHeight } from '../lib/use-viewport-height'
 import type { StandingsFile, TeamStanding } from '../types/standings'
 import { TeamChip } from './team-chip'
 import { TeamCardScope } from './team-card-scope'
@@ -50,7 +49,9 @@ export function LeagueTable({ standings, accent }: LeagueTableProps) {
   // Width only. The height of this element is the height of the table, so
   // asking it how much room the table has would be asking it about itself.
   const [ref, size] = useElementSize<HTMLDivElement>()
-  const viewportHeight = useViewportHeight()
+  // A fixed box measures the viewport independently of the table. The
+  // size hook floors its fractional height, which innerHeight can round up.
+  const [viewportRef, { height: viewportHeight }] = useElementSize<HTMLDivElement>()
 
   const compact = size.width < TOUCH_TABLE_WIDTH
   const fitTolerance = compact ? 0 : DESKTOP_FIT_TOLERANCE
@@ -82,7 +83,7 @@ export function LeagueTable({ standings, accent }: LeagueTableProps) {
     return () => document.fonts.removeEventListener('loadingdone', measure)
   }, [standings.teams, metrics, compact, played])
 
-  const ready = size.width > 0 && standings.teams.every(team => widths[team.id])
+  const ready = viewportHeight > 0 && size.width > 0 && standings.teams.every(team => widths[team.id])
   const horizontalInset = metrics.pointsColumnWidth + metrics.cellPadding * 2 + 2
   const requiredWidth = ready ? Math.max(...grid.rows.map(row =>
     lineWidth(row.teams.map(team => widths[team.id].full), metrics.chipGap),
@@ -93,6 +94,7 @@ export function LeagueTable({ standings, accent }: LeagueTableProps) {
   return (
     <TeamCardScope>
     <div ref={ref} className="w-full">
+      <div ref={viewportRef} aria-hidden="true" className="pointer-events-none invisible fixed inset-y-0 left-0 w-0" />
       <div ref={measurementRef} aria-hidden="true" className="invisible fixed h-0 w-0 overflow-hidden pointer-events-none">
         {standings.teams.flatMap((team, index) => CHIP_MODES.map(mode => (
           <span key={`${team.id}-${mode}`} data-measure-team={index} className="flex w-max items-center"

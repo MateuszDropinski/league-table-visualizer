@@ -12,15 +12,11 @@ html {
   scrollbar-gutter: stable;
 }
 
-/*
-  Viewport units rather than percentages, since a percentage height only
-  resolves against a parent that has one, and none of these have a height any
-  more: they are as tall as the axis turns out to be.
-*/
+/* Match the containing block without rounding the viewport height up at fractional zoom. */
 html,
 body,
 #root {
-  min-height: 100dvh;
+  height: 100%;
 }
 
 body {
