@@ -11,11 +11,8 @@
   Deliberately pure and free of React, the DOM and the standings type, so it can
   be unit tested in node and driven from a ResizeObserver by the table UI.
 
-  Rows have a floor and the grid does not shrink below it. A wide spread on a
-  short screen therefore overflows, and the page scrolls. That is a change of
-  mind about the product, not an accident: a row too short to hold a team name
-  is not worth fitting on screen, so the height a row needs wins over showing
-  the whole table at once.
+  Rows have a nominal floor to keep team names readable. A wide spread
+  on a short screen therefore overflows, and the page scrolls.
 */
 
 /** Anything with a points total can be laid out. Standings rows are the usual input. */
@@ -24,14 +21,11 @@ export interface Placeable {
 }
 
 /**
- * The shortest a row may be, which is what a crest and a readable name need.
- * Rows never go below it, so this is also what decides when a table scrolls.
+ * The default row floor, which keeps a crest and name readable. A small
+ * desktop fit tolerance can absorb a few pixels of total overflow.
  *
- * It follows from the 12px type floor in `row-metrics.ts` rather than being
- * picked: a 12px name paints a line box of about 16.2px, the row keeps a
- * twelfth of its height as padding at each end, and 22px is the shortest row
- * that still leaves the line room. Lowering it would mean shrinking the type,
- * and type this size is the point at which a name is read rather than decoded.
+ * At the 12px type floor in `row-metrics.ts`, a name uses about 16.2px of
+ * height. The rest leaves room for padding and row dividers.
  */
 export const MIN_ROW_HEIGHT = 22
 
@@ -48,13 +42,13 @@ export interface GridRow<T> {
 export interface Grid<T> {
   /** One per point value, from the leader's total down to the last team's. */
   rows: GridRow<T>[]
-  /** Uniform across every row, by invariant. Never below `MIN_ROW_HEIGHT`. */
+  /** Uniform across every row. */
   rowHeight: number
   /** Points from the leader to the last team, which is one less than the row count. */
   spread: number
   /** What the grid occupies. Greater than the container height when it scrolls. */
   height: number
-  /** True once the row floor pushes the grid past the height it was given. */
+  /** True when the grid is taller than the viewport. */
   scrolls: boolean
 }
 
@@ -64,14 +58,14 @@ export interface Grid<T> {
  * `availableHeight` is the viewport, since nothing sits above or below the
  * table and the table is what the page is.
  *
- * Rows share out the height when there is enough of it and sit on
- * `MIN_ROW_HEIGHT` when there is not, in which case `scrolls` is true and the
- * grid is taller than the viewport on purpose.
+ * `fitTolerance` is the maximum total overflow rows can absorb by shrinking
+ * up to one pixel each. Larger overflows keep the nominal row floor and scroll.
  */
 export function computeGrid<T extends Placeable>(
   teams: readonly T[],
   availableHeight: number,
   minimumRowHeight = MIN_ROW_HEIGHT,
+  fitTolerance = 0,
 ): Grid<T> {
   if (teams.length === 0) {
     return { rows: [], rowHeight: 0, spread: 0, height: 0, scrolls: false }
@@ -93,8 +87,9 @@ export function computeGrid<T extends Placeable>(
   // Inclusive of both ends, so a league whose leader and last team share a
   // total is one row rather than none.
   const rowCount = top - bottom + 1
-  const rowHeight = Math.max(MIN_ROW_HEIGHT, minimumRowHeight, availableHeight / rowCount)
-  const height = rowHeight * rowCount
+  const minimumHeight = Math.max(MIN_ROW_HEIGHT, minimumRowHeight) * rowCount
+  const tolerance = Math.min(fitTolerance, rowCount)
+  const height = minimumHeight > availableHeight + tolerance ? minimumHeight : availableHeight
 
   const rows: GridRow<T>[] = []
   for (let points = top; points >= bottom; points -= 1) {
@@ -103,9 +98,9 @@ export function computeGrid<T extends Placeable>(
 
   return {
     rows,
-    rowHeight,
+    rowHeight: height / rowCount,
     spread: top - bottom,
     height,
-    scrolls: height > availableHeight + 1e-9,
+    scrolls: height > availableHeight,
   }
 }

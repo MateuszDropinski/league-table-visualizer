@@ -106,7 +106,8 @@ test('fractional width boundaries cannot accidentally add a flex line', () => {
 
 test('padding and line boxes fit even the shortest rows on desktop and mobile', () => {
   for (const compact of [false, true]) {
-    for (let height = MIN_ROW_HEIGHT; height <= 200; height += 0.25) {
+    const minimumHeight = compact ? MIN_ROW_HEIGHT : MIN_ROW_HEIGHT - 1
+    for (let height = minimumHeight; height <= 200; height += 0.25) {
       const metrics = rowMetrics(height, compact)
       const budget = rowLineBudget(metrics, height, false)
       const painted = budget * metrics.chipHeight + (budget - 1) * metrics.chipRowGap
@@ -126,7 +127,7 @@ test('all six snapshots retain equal points spacing and fit their row budgets at
         const contentWidth = width - metrics.pointsColumnWidth - metrics.cellPadding * 2 - 2
         const budget = rowLineBudget(metrics, grid.rowHeight, grid.scrolls)
         assert.equal(grid.rows.length, grid.spread + 1)
-        assert.equal(grid.height, grid.rowHeight * grid.rows.length)
+        assert.ok(Math.abs(grid.height - grid.rowHeight * grid.rows.length) < 1e-9)
         assert.ok(grid.rowHeight >= MIN_ROW_HEIGHT)
         for (const row of grid.rows) {
           // Deliberately generous name widths exercise the planner, independently

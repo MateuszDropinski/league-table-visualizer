@@ -31,13 +31,15 @@ one line in the richest state that fits. Full names are measured in the actual
 UI font, including positions and games-in-hand markers. Desktop tables expand
 from their usual width into available side space before shortening labels.
 
-Row height is fixed by the viewport and points spread, with a 22px minimum.
+Row height depends on the viewport and points spread, with a nominal 22px
+minimum. Desktop rows can shrink by up to 1px each to absorb up to 8px of
+total overflow and keep the table on one screen.
 If no single-line state fits, teams can wrap only into spare height already
 inside that row, and only while the entire table fits the screen. Wrapping
 never makes the grid taller or introduces vertical scrolling. An exceptionally
 crowded row that cannot fit even crests and positions keeps one horizontally
 scrollable line so every club stays reachable. Wide season spreads may still
-require the normal document scrollbar because of the 22px row floor.
+require the normal document scrollbar.
 
 Mobile metrics balance readability and the overview: 13px names/ranks, 14px
 points and 24px crests/chips, with 6px horizontal gaps, 2px line gaps and up to

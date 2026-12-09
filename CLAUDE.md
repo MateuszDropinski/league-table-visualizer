@@ -30,8 +30,9 @@ club counts must be updated in src/data/leagues.ts if the competition changes.
 
 - Every integer point value between highest and lowest occupied totals gets a
   row, including empty levels. All rows have exactly equal height.
-- Row height is max(22px, viewport height / row count). Wrapping never grows
-  the grid. The document scrolls only when the 22px floor requires it.
+- The nominal row floor is 22px. Desktop rows can shrink by up to 1px each
+  to absorb up to 8px of total overflow. Larger overflows scroll with the
+  document. Wrapping never grows the grid.
 - Never skip, compress or round away a point value.
 - Desktop content varies with row height, with type at least 12px. On phones,
   use 13px names/ranks, 14px points and 24px crests/chips, capped by the
