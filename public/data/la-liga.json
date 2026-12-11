@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-12",
   "league": {
     "country": "Spain",
     "id": 2,
@@ -83,7 +83,7 @@
       "won": 9
     },
     {
-      "drawn": 4,
+      "drawn": 5,
       "form": [],
       "goalDifference": 5,
       "goalsAgainst": 23,
@@ -92,8 +92,8 @@
       "logo": "https://e0.365dm.com/football/badges/64/675.png",
       "lost": 4,
       "name": "Sevilla",
-      "played": 15,
-      "points": 25,
+      "played": 16,
+      "points": 26,
       "rank": 5,
       "shortName": "Sevilla",
       "won": 7
@@ -307,7 +307,7 @@
       "won": 2
     },
     {
-      "drawn": 5,
+      "drawn": 6,
       "form": [],
       "goalDifference": -9,
       "goalsAgainst": 26,
@@ -316,8 +316,8 @@
       "logo": "https://e0.365dm.com/football/badges/64/1202.png",
       "lost": 8,
       "name": "Elche",
-      "played": 15,
-      "points": 11,
+      "played": 16,
+      "points": 12,
       "rank": 19,
       "shortName": "Elche",
       "won": 2

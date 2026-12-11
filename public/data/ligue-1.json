@@ -6,7 +6,7 @@
     "country": "France",
     "season": 2026
   },
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-12",
   "sources": [
     {
       "name": "Sky Sports",
@@ -179,11 +179,27 @@
       "form": []
     },
     {
+      "id": 1786962536,
+      "name": "Toulouse",
+      "shortName": "Toulouse",
+      "logo": "https://e0.365dm.com/football/badges/64/526.png",
+      "rank": 11,
+      "points": 18,
+      "played": 14,
+      "won": 4,
+      "drawn": 6,
+      "lost": 4,
+      "goalsFor": 20,
+      "goalsAgainst": 20,
+      "goalDifference": 0,
+      "form": []
+    },
+    {
       "id": 3665214444,
       "name": "RC Lens",
       "shortName": "RC Lens",
       "logo": "https://e0.365dm.com/football/badges/64/691.png",
-      "rank": 11,
+      "rank": 12,
       "points": 17,
       "played": 13,
       "won": 5,
@@ -192,22 +208,6 @@
       "goalsFor": 23,
       "goalsAgainst": 19,
       "goalDifference": 4,
-      "form": []
-    },
-    {
-      "id": 1786962536,
-      "name": "Toulouse",
-      "shortName": "Toulouse",
-      "logo": "https://e0.365dm.com/football/badges/64/526.png",
-      "rank": 12,
-      "points": 17,
-      "played": 13,
-      "won": 4,
-      "drawn": 5,
-      "lost": 4,
-      "goalsFor": 19,
-      "goalsAgainst": 19,
-      "goalDifference": 0,
       "form": []
     },
     {
@@ -248,13 +248,13 @@
       "shortName": "Auxerre",
       "logo": "https://e0.365dm.com/football/badges/64/819.png",
       "rank": 15,
-      "points": 12,
-      "played": 13,
+      "points": 13,
+      "played": 14,
       "won": 3,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 7,
-      "goalsFor": 15,
-      "goalsAgainst": 28,
+      "goalsFor": 16,
+      "goalsAgainst": 29,
       "goalDifference": -13,
       "form": []
     },
