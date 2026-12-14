@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "league": {
     "country": "Spain",
     "id": 2,
@@ -211,6 +211,22 @@
       "won": 5
     },
     {
+      "drawn": 6,
+      "form": [],
+      "goalDifference": 0,
+      "goalsAgainst": 17,
+      "goalsFor": 17,
+      "id": 466734304,
+      "logo": "https://e0.365dm.com/football/badges/64/544.png",
+      "lost": 6,
+      "name": "Espanyol",
+      "played": 16,
+      "points": 18,
+      "rank": 13,
+      "shortName": "Espanyol",
+      "won": 4
+    },
+    {
       "drawn": 3,
       "form": [],
       "goalDifference": -12,
@@ -222,25 +238,9 @@
       "name": "Rayo Vallecano",
       "played": 16,
       "points": 18,
-      "rank": 13,
+      "rank": 14,
       "shortName": "R Vallecano",
       "won": 5
-    },
-    {
-      "drawn": 5,
-      "form": [],
-      "goalDifference": 0,
-      "goalsAgainst": 16,
-      "goalsFor": 16,
-      "id": 466734304,
-      "logo": "https://e0.365dm.com/football/badges/64/544.png",
-      "lost": 6,
-      "name": "Espanyol",
-      "played": 15,
-      "points": 17,
-      "rank": 14,
-      "shortName": "Espanyol",
-      "won": 4
     },
     {
       "drawn": 5,
@@ -259,17 +259,17 @@
       "won": 4
     },
     {
-      "drawn": 7,
+      "drawn": 8,
       "form": [],
       "goalDifference": -5,
-      "goalsAgainst": 18,
-      "goalsFor": 13,
+      "goalsAgainst": 19,
+      "goalsFor": 14,
       "id": 4182721518,
       "logo": "https://e0.365dm.com/football/badges/64/1164.png",
       "lost": 6,
       "name": "Celta Vigo",
-      "played": 15,
-      "points": 13,
+      "played": 16,
+      "points": 14,
       "rank": 16,
       "shortName": "Celta Vigo",
       "won": 2
