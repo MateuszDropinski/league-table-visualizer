@@ -6,7 +6,7 @@
     "country": "France",
     "season": 2026
   },
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-20",
   "sources": [
     {
       "name": "Sky Sports",
@@ -40,7 +40,7 @@
       "shortName": "Marseille",
       "logo": "https://e0.365dm.com/football/badges/64/462.png",
       "rank": 2,
-      "points": 27,
+      "points": 26,
       "played": 14,
       "won": 9,
       "drawn": 0,
@@ -48,7 +48,9 @@
       "goalsFor": 29,
       "goalsAgainst": 18,
       "goalDifference": 11,
-      "form": []
+      "form": [],
+      "pointsAdjustment": -1,
+      "adjustmentNote": "One-point deduction imposed by the DNCG on 17 December 2026."
     },
     {
       "id": 1805019952,
