@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21",
+  "checkedAt": "2026-12-22",
   "league": {
     "country": "Spain",
     "id": 2,
@@ -69,14 +69,14 @@
     {
       "drawn": 4,
       "form": [],
-      "goalDifference": 5,
-      "goalsAgainst": 23,
-      "goalsFor": 28,
+      "goalDifference": 4,
+      "goalsAgainst": 25,
+      "goalsFor": 29,
       "id": 2768471305,
       "logo": "https://e0.365dm.com/football/badges/64/1189.png",
-      "lost": 3,
+      "lost": 4,
       "name": "Real Betis",
-      "played": 16,
+      "played": 17,
       "points": 31,
       "rank": 4,
       "shortName": "Real Betis",
@@ -99,6 +99,22 @@
       "won": 8
     },
     {
+      "drawn": 6,
+      "form": [],
+      "goalDifference": 10,
+      "goalsAgainst": 18,
+      "goalsFor": 28,
+      "id": 3514151793,
+      "logo": "https://e0.365dm.com/football/badges/64/1195.png",
+      "lost": 4,
+      "name": "Athletic Club",
+      "played": 17,
+      "points": 27,
+      "rank": 6,
+      "shortName": "Ath Club",
+      "won": 7
+    },
+    {
       "drawn": 3,
       "form": [],
       "goalDifference": 8,
@@ -110,7 +126,7 @@
       "name": "Villarreal",
       "played": 17,
       "points": 27,
-      "rank": 6,
+      "rank": 7,
       "shortName": "Villarreal",
       "won": 8
     },
@@ -126,25 +142,9 @@
       "name": "Real Sociedad",
       "played": 18,
       "points": 25,
-      "rank": 7,
+      "rank": 8,
       "shortName": "Sociedad",
       "won": 8
-    },
-    {
-      "drawn": 6,
-      "form": [],
-      "goalDifference": 9,
-      "goalsAgainst": 17,
-      "goalsFor": 26,
-      "id": 3514151793,
-      "logo": "https://e0.365dm.com/football/badges/64/1195.png",
-      "lost": 4,
-      "name": "Athletic Club",
-      "played": 16,
-      "points": 24,
-      "rank": 8,
-      "shortName": "Ath Club",
-      "won": 6
     },
     {
       "drawn": 6,
